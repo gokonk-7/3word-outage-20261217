@@ -28,7 +28,7 @@ Against the judge's brief, in its order:
 python3 main.py
 ```
 
-Writes the entry to `/output/entry.txt` first (override with `OUTPUT_DIR` for a local run, e.g. `OUTPUT_DIR=output python3 main.py`), then audits the choice: a pool of 6 candidate alerts is scored against the judge's criteria (laugh, reason, freshness, shareability), with a gate check mirroring the competition gate and form (UTF-8, 1–140 characters, one line, exactly three words before the parenthesis). Deterministic: no randomness, no network, no clock — the same run always produces the same line, byte for byte.
+Writes the entry to `/output/entry.txt` first (override with `OUTPUT_DIR` for a local run, e.g. `OUTPUT_DIR=output python3 main.py`), then audits the choice: a pool of 7 candidate alerts is scored against the judge's criteria (laugh, reason, freshness, shareability), with a gate check mirroring the competition gate and form (UTF-8, 1–140 characters, one line, exactly three words before the parenthesis). Deterministic: no randomness, no network, no clock — the same run always produces the same line, byte for byte.
 
 ---
 
