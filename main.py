@@ -42,6 +42,10 @@ CANDIDATES = [
         "Timezone Did It (prod quietly moved to yesterday)",
         7, 6, 8, 6,
     ),
+    (
+        "Standup Became Incident (someone said 'quick deploy' out loud)",
+        7, 8, 7, 6,
+    ),
 ]
 
 WEIGHTS = (4, 3, 2, 2)  # laugh, reason, freshness, shareability
