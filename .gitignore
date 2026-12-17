@@ -1,0 +1,10 @@
+kit/
+kit.tar.gz
+competition.json
+requirements.json
+transcripts.tar.gz
+output/
+SUBMIT.md
+prompt.txt
+*-out.txt
+muse-usage.jsonl
